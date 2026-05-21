@@ -1,0 +1,6 @@
+ID;titulo;descricao;instrutor;dataInicio;dataFim;cargaHoraria
+11111111-1111-1111-1111-111111111111;Introdução ao SAP CAP;Hands-on prático sobre o Cloud Application Programming Model;Lucas Souza;2026-05-20;2026-05-20;2
+22222222-2222-2222-2222-222222222222;Fiori Elements na Prática;Construindo apps Fiori a partir de annotations CDS;Ana Lima;2026-06-10;2026-06-10;4
+33333333-3333-3333-3333-333333333333;HANA Cloud para Desenvolvedores;Modelagem e performance no SAP HANA Cloud;Carlos Pereira;2026-07-15;2026-07-16;8
+44444444-4444-4444-4444-444444444444;BTP Cloud Foundry — Deploy e Operação;Ciclo completo de deploy de apps SAP no BTP;Marina Costa;2026-08-05;2026-08-05;3
+55555555-5555-5555-5555-555555555555;Integração com SAP S/4HANA via OData;Consumindo serviços de backend SAP em apps modernos;Roberto Dias;2026-09-12;2026-09-12;4

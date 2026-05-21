@@ -1,0 +1,13 @@
+node_modules/
+gen/
+dist/
+mta_archives/
+*.mtar
+*.mtaext
+.env
+.DS_Store
+*.log
+db.sqlite
+db.sqlite-journal
+.cdsrc-private.json
+default-env.json

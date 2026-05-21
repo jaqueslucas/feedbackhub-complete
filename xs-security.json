@@ -1,0 +1,29 @@
+{
+  "xsappname": "feedbackhub",
+  "tenant-mode": "dedicated",
+  "description": "Security profile do FeedbackHub",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.admin",
+      "description": "Administra treinamentos, participantes e avaliações"
+    }
+  ],
+  "role-templates": [
+    {
+      "name": "FeedbackAdmin",
+      "description": "Administrador do FeedbackHub",
+      "scope-references": [
+        "$XSAPPNAME.admin"
+      ]
+    }
+  ],
+  "role-collections": [
+    {
+      "name": "FeedbackHubAdmin",
+      "description": "Role collection para admins do FeedbackHub",
+      "role-template-references": [
+        "$XSAPPNAME.FeedbackAdmin"
+      ]
+    }
+  ]
+}
